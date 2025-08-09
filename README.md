@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I'm Aryan
 
-<!--
-**gitAryan93/gitAryan93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer specializing in Python, Machine Learning, and real-world AI applications.  
+Built 25+ projects ranging from small automation tools to full ML-powered solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Portfolio Highlights
+
+- [Resume Screener AI](https://github.com/YourUsername/resume-screener-ai) – AI-powered resume classification and keyword matching.
+- [Real Estate Price Predictor](https://github.com/YourUsername/real-estate-price-predictor) – Multiple regression model for housing prices.
+- [Breast Cancer Classifier Suite](https://github.com/YourUsername/breast-cancer-classifier) – ML classification models comparison.
+- [Weather App](https://github.com/YourUsername/weather-app) – API-powered live weather data tool.
+
+---
+
+## 🛠 Skills
+
+Python, Machine Learning, Data Analysis, Data Visualization, Pandas, NumPy, Matplotlib, Scikit-learn, API Integration, Git, GitHub, Data Cleaning, Model Evaluation, CLI Development
+
+---
+
+## 🌐 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/aryan-h-6989661b8
+- GitHub: https://github.com/gitAryan93/gitAryan93/edit/main/README.md
